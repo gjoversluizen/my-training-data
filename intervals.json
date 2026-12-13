@@ -1,58 +1,10 @@
 {
-  "generated_at": "2026-12-12T08:57:24.956785",
+  "generated_at": "2026-12-13T00:59:03.850975",
   "schema_version": 1,
   "version": "3.128",
   "script_hash": "bdb9610cbd7c",
   "scan_hours": 72,
   "retention_days": 14,
-  "activities": [
-    {
-      "activity_id": "i215807727",
-      "date": "2026-11-28",
-      "start_datetime": "2026-11-28T18:47:53",
-      "type": "VirtualRide",
-      "name": "Evening Virtual Ride",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1857,
-          "moving_secs": 1857,
-          "start_secs": 0,
-          "end_secs": 1857,
-          "avg_power": 136,
-          "max_power": 309,
-          "avg_hr": 115,
-          "max_hr": 129,
-          "min_hr": 63,
-          "avg_cadence": 83.68615,
-          "zone": 2,
-          "w_bal_start": 17600,
-          "w_bal_end": 17586,
-          "training_load": 20.198181
-        }
-      ],
-      "zone_basis": "power"
-    }
-  ],
-  "fetch_state": {
-    "i215807727": {
-      "date": "2026-11-28",
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-11-28T20:26:43.276026",
-        "last_attempt": "2026-11-28T20:26:43.276026",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-11-28T18:27:01.411+00:00"
-      },
-      "streams": {
-        "attempts": 9,
-        "first_seen": "2026-11-28T20:26:43.276026",
-        "last_attempt": "2026-12-02T07:58:59.904134",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    }
-  }
+  "activities": [],
+  "fetch_state": {}
 }
