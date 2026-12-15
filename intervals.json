@@ -1,10 +1,59 @@
 {
-  "generated_at": "2026-12-14T22:43:47.587348",
+  "generated_at": "2026-12-15T16:15:33.707414",
   "schema_version": 1,
   "version": "3.128",
   "script_hash": "bdb9610cbd7c",
   "scan_hours": 72,
   "retention_days": 14,
-  "activities": [],
-  "fetch_state": {}
+  "activities": [
+    {
+      "activity_id": "i222880117",
+      "date": "2026-12-15",
+      "start_datetime": "2026-12-15T07:41:06",
+      "type": "VirtualRide",
+      "name": "Morning Virtual Ride",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1428,
+          "moving_secs": 1428,
+          "start_secs": 0,
+          "end_secs": 1428,
+          "avg_power": 141,
+          "max_power": 238,
+          "avg_hr": 117,
+          "max_hr": 128,
+          "min_hr": 94,
+          "avg_cadence": 84.1213,
+          "zone": 2,
+          "w_bal_start": 17600,
+          "w_bal_end": 17585,
+          "training_load": 16.665277
+        }
+      ],
+      "zone_basis": "power"
+    }
+  ],
+  "fetch_state": {
+    "i222880117": {
+      "date": "2026-12-15",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-15T16:15:33.707414",
+        "last_attempt": "2026-12-15T16:15:33.707414",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-15T07:10:16.798+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-15T16:15:33.707414",
+        "last_attempt": "2026-12-15T16:15:33.707414",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-15T16:20:33.707414"
+      }
+    }
+  }
 }
