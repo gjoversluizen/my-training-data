@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:42:19.135784",
+  "generated_at": "2026-12-21T17:14:53.238476",
   "schema_version": 1,
   "version": "3.128",
   "script_hash": "bdb9610cbd7c",
@@ -61,6 +61,46 @@
         }
       ],
       "zone_basis": "power"
+    },
+    {
+      "activity_id": "i225926175",
+      "date": "2026-12-21",
+      "start_datetime": "2026-12-21T12:39:21",
+      "type": "NordicSki",
+      "name": "Lunch Nordic Ski",
+      "interval_summary": [
+        "1x 1h14m 108bpm",
+        "1x 3h1m 103bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "4442s@108bpm36rpm",
+          "duration_secs": 4442,
+          "moving_secs": 4442,
+          "start_secs": 0,
+          "end_secs": 4442,
+          "avg_hr": 108,
+          "max_hr": 151,
+          "min_hr": 75,
+          "avg_cadence": 36.067604,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "10872s@103bpm33rpm",
+          "duration_secs": 10872,
+          "moving_secs": 10871,
+          "start_secs": 4442,
+          "end_secs": 15314,
+          "avg_hr": 103,
+          "max_hr": 152,
+          "min_hr": 72,
+          "avg_cadence": 32.516014,
+          "zone": 1
+        }
+      ],
+      "zone_basis": "hr"
     }
   ],
   "fetch_state": {
@@ -98,6 +138,25 @@
         "last_attempt": "2026-12-19T07:26:07.212864",
         "status": "tombstone",
         "reason": "retry_expired"
+      }
+    },
+    "i225926175": {
+      "date": "2026-12-21",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-21T17:14:53.238476",
+        "last_attempt": "2026-12-21T17:14:53.238476",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-21T16:10:54.332+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-21T17:14:53.238476",
+        "last_attempt": "2026-12-21T17:14:53.238476",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-21T17:19:53.238476"
       }
     }
   }
