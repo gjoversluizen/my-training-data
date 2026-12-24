@@ -71,7 +71,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-24T16:43:45.043049",
+    "last_updated": "2026-12-24T21:36:47.349955",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.128"
@@ -303,7 +303,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 8183,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -531,11 +531,6 @@
         },
         "weight_kg": 77.0,
         "weight_source": "athlete_profile",
-        "ski": {
-          "anchors": null,
-          "coverage_ratio": 0.0,
-          "note": "Too few observed anchors (0, need 2+)."
-        },
         "cycling": {
           "anchors": {
             "300s": {
@@ -628,6 +623,11 @@
           "w_prime_used": 17479,
           "ftp_staleness_days": 114,
           "model_trust_note": "CP/W' model (P=CP+W'/t) is primary for durations \u226420min where W' contribution is meaningful. Coggan duration factors (Allen & Coggan, 3rd ed.) are the established reference for \u226560min. 30min is the crossover zone where both apply. model_divergence_pct = (actual - CP_model) / CP_model \u00d7 100. Positive divergence at short durations may indicate strong anaerobic capacity or stale W' value. Indoor MMP is typically 3-5% lower than outdoor (cooling, motivation) \u2014 source flag indicates which environment produced each anchor."
+        },
+        "ski": {
+          "anchors": null,
+          "coverage_ratio": 0.0,
+          "note": "Too few observed anchors (0, need 2+)."
         }
       },
       "dfa_a1_profile": null
@@ -695,7 +695,7 @@
     "p_max": 618,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-24T16:43:45.042220",
+    "calculation_timestamp": "2026-12-24T21:36:47.348990",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -3605,7 +3605,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 8183,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
